@@ -1,7 +1,7 @@
 {
   "name": "eu-gas-imports",
   "title": "EU natural gas imports by country of origin since 1990 (Eurostat)",
-  "description": "Russia supplied 44% of the gas the EU imported from outside the bloc in 2021 and 14% in 2024, down from 153 to 38 billion cubic metres. Norway became the biggest supplier (85 billion, 30%) and US imports more than doubled, from 20 to 46 billion. Eurostat's annual natural gas imports (pipeline and LNG, million cubic metres) for the EU-27 by country of origin, 1990-2024, and for each member state by partner, including gas traded between member states.",
+  "description": "Gas reported as Russian made up 44% of the EU's imports from outside the bloc in 2021 and 14% in 2024, down from 153 to 38 billion cubic metres. Norway became the biggest supplier (85 billion, 30%) and US imports more than doubled, from 20 to 46 billion. Eurostat's annual natural gas imports (pipeline and LNG, million cubic metres) for the EU-27 by country of origin, 1990-2024, and for each member state by partner, including gas traded between member states.",
   "keywords": [
     "eu gas imports",
     "russian gas imports eu",
@@ -211,7 +211,7 @@
   "views": [
     {
       "name": "main-suppliers",
-      "title": "Norway and the US replaced Russia as the EU's main gas suppliers after 2021",
+      "title": "Norway and the US overtook Russia as the EU's biggest gas suppliers after 2021",
       "description": "Natural gas imported into the EU-27 from its four largest suppliers, billion cubic metres a year, pipeline and LNG combined.",
       "resources": [
         "eu-main-suppliers"

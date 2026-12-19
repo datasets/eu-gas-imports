@@ -9,8 +9,9 @@ countries, not specified...). Partners are countries of origin in this annual ta
 eu-imports-by-origin.csv: EU-27 imports from each non-EU partner per year, with its share of
 extra-EU imports. eu-main-suppliers.csv: the same for the main suppliers plus the extra-EU total
 (the chart's input). member-state-imports.csv: each member state's imports by partner, including
-other member states. Rows that are zero in the source are left out. Stops if the header changes,
-a value is flagged as missing, or a partner code has no name.
+other member states. Rows that are zero, missing or confidential in the source are left out (a
+missing main supplier is written blank). Stops if the header changes, a partner code has no name,
+or extra-EU plus intra-EU imports do not add up to the EU total.
 """
 import collections, csv, pathlib
 
@@ -83,7 +84,10 @@ write("eu-imports-by-origin.csv", ["year", "partner_code", "partner", "imports_m
 main = []
 for y in years:
     for code, name in MAIN.items():
-        val = v.get(("EU27_2020", code, y), 0)
+        val = v.get(("EU27_2020", code, y))
+        if val is None:
+            main.append([y, name, "", "", ""])
+            continue
         main.append([y, name, mcm(val), f"{val / 1000:.1f}", f"{100 * val / extra[y]:.1f}"])
     rest = extra[y] - sum(v.get(("EU27_2020", c, y), 0) for c in MAIN)
     main.append([y, "Other and not specified", mcm(rest), f"{rest / 1000:.1f}", f"{100 * rest / extra[y]:.1f}"])
