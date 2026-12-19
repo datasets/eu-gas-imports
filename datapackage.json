@@ -1,0 +1,291 @@
+{
+  "name": "eu-gas-imports",
+  "title": "EU natural gas imports by country of origin since 1990 (Eurostat)",
+  "description": "Russia supplied 44% of the gas the EU imported from outside the bloc in 2021 and 14% in 2024, down from 153 to 38 billion cubic metres. Norway became the biggest supplier (85 billion, 30%) and US imports more than doubled, from 20 to 46 billion. Eurostat's annual natural gas imports (pipeline and LNG, million cubic metres) for the EU-27 by country of origin, 1990-2024, and for each member state by partner, including gas traded between member states.",
+  "keywords": [
+    "eu gas imports",
+    "russian gas imports eu",
+    "eu natural gas by country of origin",
+    "eu lng imports",
+    "european gas supply",
+    "eurostat gas imports",
+    "norway gas exports europe"
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 (Eurostat reuse policy, Commission Decision 2011/833/EU). Credit: Eurostat, nrg_ti_gas. Reshaped by DataHub; Eurostat is not responsible for these changes.",
+      "path": "https://ec.europa.eu/eurostat/web/main/help/copyright-notice"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Eurostat, Imports of natural gas by partner country (nrg_ti_gas), annual, million cubic metres",
+      "path": "https://ec.europa.eu/eurostat/databrowser/view/nrg_ti_gas/default/table"
+    }
+  ],
+  "upkeep": {
+    "mode": "living",
+    "refresh": "annual",
+    "workflow": ".github/workflows/update.yml",
+    "maxLagDays": 550,
+    "gate": {
+      "key": [
+        "year",
+        "partner_code"
+      ],
+      "maxKeyLoss": 0.02,
+      "minRows": 450,
+      "resources": {
+        "data/eu-main-suppliers.csv": {
+          "key": [
+            "year",
+            "supplier"
+          ],
+          "minRows": 350,
+          "maxKeyLoss": 0
+        },
+        "data/member-state-imports.csv": {
+          "key": [
+            "year",
+            "importer_code",
+            "partner_code"
+          ],
+          "minRows": 3800
+        }
+      }
+    }
+  },
+  "status": "monitored",
+  "resources": [
+    {
+      "path": "data/eu-main-suppliers.csv",
+      "name": "eu-main-suppliers",
+      "title": "EU-27 gas imports from its main suppliers, per year",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "year",
+          "supplier"
+        ],
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year."
+          },
+          {
+            "name": "supplier",
+            "type": "string",
+            "description": "Russia, Norway, United States, Algeria, Qatar, Azerbaijan, United Kingdom, Nigeria, all other partners together with imports of unspecified origin, or all imports from outside the EU."
+          },
+          {
+            "name": "imports_mcm",
+            "type": "number",
+            "description": "Imports of natural gas (pipeline and LNG), million cubic metres.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "imports_bcm",
+            "type": "number",
+            "description": "The same in billion cubic metres, rounded to one decimal.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "share_of_extra_eu",
+            "type": "number",
+            "description": "Share of all EU-27 imports from outside the EU that year, %.",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            }
+          }
+        ]
+      }
+    },
+    {
+      "path": "data/eu-imports-by-origin.csv",
+      "name": "eu-imports-by-origin",
+      "title": "EU-27 gas imports by country of origin, per year",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "year",
+          "partner_code"
+        ],
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year."
+          },
+          {
+            "name": "partner_code",
+            "type": "string",
+            "description": "Eurostat partner code: ISO 3166-1 alpha-2 (UK for the United Kingdom), or a residual such as NSP (not specified) or EUR_OTH (other European countries)."
+          },
+          {
+            "name": "partner",
+            "type": "string",
+            "description": "Country of origin, or a residual group."
+          },
+          {
+            "name": "imports_mcm",
+            "type": "number",
+            "description": "Imports of natural gas (pipeline and LNG), million cubic metres.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "share_of_extra_eu",
+            "type": "number",
+            "description": "Share of all EU-27 imports from outside the EU that year, %.",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            }
+          }
+        ]
+      }
+    },
+    {
+      "path": "data/member-state-imports.csv",
+      "name": "member-state-imports",
+      "title": "Gas imports of each EU member state by partner, per year",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "year",
+          "importer_code",
+          "partner_code"
+        ],
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year."
+          },
+          {
+            "name": "importer_code",
+            "type": "string",
+            "description": "Eurostat code of the importing member state (ISO alpha-2, EL for Greece)."
+          },
+          {
+            "name": "importer",
+            "type": "string",
+            "description": "Importing member state."
+          },
+          {
+            "name": "partner_code",
+            "type": "string",
+            "description": "Eurostat partner code; TOTAL for the member state's total imports."
+          },
+          {
+            "name": "partner",
+            "type": "string",
+            "description": "Partner country (including other member states), a residual group, or Total."
+          },
+          {
+            "name": "imports_mcm",
+            "type": "number",
+            "description": "Imports of natural gas (pipeline and LNG), million cubic metres.",
+            "constraints": {
+              "minimum": 0
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "main-suppliers",
+      "title": "Norway and the US replaced Russia as the EU's main gas suppliers after 2021",
+      "description": "Natural gas imported into the EU-27 from its four largest suppliers, billion cubic metres a year, pipeline and LNG combined.",
+      "resources": [
+        "eu-main-suppliers"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 320,
+        "transform": [
+          {
+            "filter": "toNumber(datum.year) >= 2000 && indexof(['Russia','Norway','United States','Algeria'], datum.supplier) >= 0"
+          },
+          {
+            "calculate": "toNumber(datum.imports_bcm)",
+            "as": "bcm"
+          }
+        ],
+        "mark": {
+          "type": "line",
+          "strokeWidth": 2
+        },
+        "encoding": {
+          "x": {
+            "field": "year",
+            "type": "quantitative",
+            "title": null,
+            "axis": {
+              "format": "d"
+            }
+          },
+          "y": {
+            "field": "bcm",
+            "type": "quantitative",
+            "title": "Imports (billion cubic metres)"
+          },
+          "color": {
+            "field": "supplier",
+            "type": "nominal",
+            "title": null,
+            "scale": {
+              "domain": [
+                "Russia",
+                "Norway",
+                "United States",
+                "Algeria"
+              ],
+              "range": [
+                "#b91c1c",
+                "#1d4ed8",
+                "#0f766e",
+                "#a16207"
+              ]
+            },
+            "legend": {
+              "orient": "bottom"
+            }
+          },
+          "tooltip": [
+            {
+              "field": "supplier",
+              "title": "Supplier"
+            },
+            {
+              "field": "year",
+              "title": "Year"
+            },
+            {
+              "field": "bcm",
+              "title": "Billion cubic metres",
+              "format": ".1f"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

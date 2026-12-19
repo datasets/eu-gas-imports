@@ -1,0 +1,19 @@
+{
+  "retrieved": "2026-12-20",
+  "userAgent": "datahub-commons-refresh/1.0 (+https://github.com/datasets; hello@datahub.io)",
+  "dataset": "nrg_ti_gas",
+  "files": [
+    {
+      "name": "nrg_ti_gas.csv",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/nrg_ti_gas/A.G3000..MIO_M3./?format=SDMX-CSV&compressed=false",
+      "bytes": 17239595,
+      "sha256": "9f12d8e333fd7e879296daac0a823e6f5a8eec9bae1afa5d78f2d8c0552bec37"
+    },
+    {
+      "name": "partner.tsv",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/codelist/ESTAT/PARTNER?format=TSV",
+      "bytes": 15347,
+      "sha256": "3c6d3a097c00bb7dd2d3b13cd2fd788e4eec0dedbc75c3fb9456a52ddfccac94"
+    }
+  ]
+}

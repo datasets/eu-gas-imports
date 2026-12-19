@@ -1,0 +1,488 @@
+EUR	Europe*
+EU	European Union (EU6-1958, EU9-1973, EU10-1981, EU12-1986, EU15-1995, EU25-2004, EU27-2007, EU28-2013, EU27-2020)
+EU27_2020	European Union - 27 countries (from 2020)
+EU28	European Union - 28 countries (2013-2020)
+EU27_2007	European Union - 27 countries (2007-2013)
+EU25	European Union - 25 countries (2004-2006)
+EU15	European Union - 15 countries (1995-2004)
+NMS13	New Member States - 13 countries (from 2013)
+NMS12	New Member States - 12 countries (2007-2013)
+NMS10	New Member States - 10 countries (2004-2006)
+EU12	European Community - 12 countries (1986-1994)
+EA	Euro area (EA11-1999, EA12-2001, EA13-2007, EA15-2008, EA16-2009, EA17-2011, EA18-2014, EA19-2015, EA20-2023, EA21-2026)
+EA21	Euro area – 21 countries (from 2026)
+EA20	Euro area – 20 countries (2023-2025)
+EA19	Euro area - 19 countries  (2015-2022)
+EA18	Euro area - 18 countries (2014)
+EA17	Euro area - 17 countries (2011-2013)
+EA16	Euro area - 16 countries (2009-2010)
+EA15	Euro area - 15 countries (2008)
+EA13	Euro area - 13 countries (2007)
+EA12	Euro area - 12 countries (2001-2006)
+EA11	Euro area - 11 countries (1999-2000)
+BE	Belgium
+BG	Bulgaria
+CZ	Czechia
+DK	Denmark
+DE	Germany
+DEW	Federal Republic of Germany (former territory of the FRG only)
+EE	Estonia
+IE	Ireland
+EL	Greece
+ES	Spain
+ES630	Ceuta
+ES640	Melilla
+FR	France
+FR91	Guadeloupe (NUTS 2010)
+FR92	Martinique (NUTS 2010)
+FR93	Guyane (NUTS 2010)
+FR94	Réunion (NUTS 2010)
+YT	Mayotte (FR - part of EU as of 01.01.2014)
+HR	Croatia
+IT	Italy
+CY	Cyprus
+LV	Latvia
+LT	Lithuania
+LU	Luxembourg
+HU	Hungary
+MT	Malta
+NL	Netherlands
+AT	Austria
+PL	Poland
+PT	Portugal
+RO	Romania
+SI	Slovenia
+SK	Slovakia
+FI	Finland
+SE	Sweden
+BLEU	Belgo-Luxembourg Economic Union
+BAL	Baltic countries
+EU27_2020_NEA21	EU27 countries (from 2020) not in EA21 (from 2026) - 6 countries
+EU27_2020_NEA20	EU27 countries (from 2020) not in EA20 (2023-2025) - 7 countries
+EU27_2020_NEA21_X_DK_SE	EU27 countries (from 2020) not in EA21 (from 2026), except Denmark and Sweden
+EU27_2020_NEA20_X_DK_SE	EU27 countries (from 2020) not in EA20 (2023-2025), except Denmark and Sweden
+EU27_2020_NEA19	EU27 countries (from 2020) not in EA19 (2015-2022) - 8 countries
+NMS_NEA19	New Member States not in EA19 (from 2015) - 6 countries
+EU_OTH	Other EU countries
+EU25_OTH	Other EU25 countries (2004-2006)
+EU15_OTH	Other EU15 countries (1995-2004)
+INT_EU	Intra-EU
+INT_EU27_2020	Intra-EU27 (from 2020)
+INT_EU28	Intra-EU28 (2013-2020)
+INT_EU27_2007	Intra-EU27 (2007-2013)
+INT_EU15	Intra-EU15 (1995-2004)
+INT_NMS12	Intra-New Member States - 12 countries (2007-2013)
+INT_EU_NAL	Intra-EU, not allocated
+INT_EU15_NAL	Intra-EU15 (1995-2004), not allocated
+INT_EA_NAL	Intra-euro area, not allocated
+EU27_2020_FOR	EU27 countries (from 2020) except reporting country
+EU28_FOR	EU28 countries (2013-2020) except reporting country
+EU27_2007_FOR	EU27 countries (2007-2013) except reporting country
+EU25_FOR	EU25 countries (2004-2006) except reporting country
+EU15_FOR	EU15 countries (1995-2004) except reporting country
+EU12_FOR	EU12 countries (1986-1994) except reporting country
+EEA	European Economic Area (EEA18-1995, EEA28-2004, EEA30-2007, EEA31-2013, EEA30-2020)
+EEA30_2020	European Economic Area (EU27 from 2020 and IS, LI, NO)
+EEA31	European Economic Area (EU28 - 2013-2020 and IS, LI, NO)
+EEA30_2007	European Economic Area (EU27 - 2007-2013 and IS, LI, NO)
+EEA28	European Economic Area (EU25 - 2004-2006 and IS, LI, NO)
+EEA18	European Economic Area (EU15 - 1995-2004 and IS, LI, NO)
+EEA_NEU	EEA-countries except the EU-countries
+EEA18_OTH	Other European Economic Area (EU15 - 1995-2004 and IS, LI, NO)
+EFTA	European Free Trade Association
+IS	Iceland
+LI	Liechtenstein
+NO	Norway
+CH	Switzerland
+EFTA_FOR	European Free Trade Association except reporting country
+UK	United Kingdom
+CC9_23	Candidate countries from 2023 (9 countries)
+CC9_23_FOR	Candidate countries from 2023 (9 countries) except reporting country
+CC8_22	Candidate countries from 2022 (8 countries)
+CC8_22_FOR	Candidate countries from 2022 (8 countries) except reporting country
+CC5_15	Candidate countries from 2015 (5 countries)
+CC5_15_FOR	Candidate countries from 2015 (5 countries) except reporting country
+CC5_13	Candidate countries in 2013 (5 countries)
+CC5_13_FOR_X_IS	Candidate countries in 2013 (5 countries) except reporting country and Iceland
+CC5_10	Candidate countries in 2010 (5 countries)
+CC4_10	Candidate countries in 2010 (4 countries)
+CC3_07	Candidate countries in 2007 (3 countries)
+BA	Bosnia and Herzegovina
+ME	Montenegro
+MD	Moldova
+MK	North Macedonia
+GE	Georgia
+AL	Albania
+RS	Serbia
+TR	Türkiye
+UA	Ukraine
+XK	Kosovo*
+EUR_C_E	Central and Eastern Europe
+EUR_C_E_OTH	Other Central and Eastern European countries
+WBC	WBC - Western Balkan Countries (aggregate changing according to the context)
+AD	Andorra
+BY	Belarus
+GG	Guernsey
+JE	Jersey
+CQ	Sark
+FO	Faroes
+GI	Gibraltar
+VA	Holy See
+IM	Isle of Man
+MC	Monaco
+RU	Russia
+SM	San Marino
+SJ	Svalbard and Jan Mayen
+CZ_SK	Czechoslovakia
+RS_ME	Serbia and Montenegro
+EX_YU	Yugoslavia
+EX_YU_OTH	Other countries of former Yugoslavia (before 1992)
+EX_SU	Soviet Union
+EX_SU_EUR	European Republics of the former Soviet Union
+EX_SU_OTH	Other countries of former Soviet Union (before 1991)
+CIS	Commonwealth of Independent States (Former Soviet Union except BAL)
+EXT	Countries other than EU, EFTA and Candidate countries
+HDC_EXT	Highly developed countries (other than EU, EFTA and Candidate countries)
+MDC_EXT	Medium developed countries (other than EU, EFTA and Candidate countries)
+LDC_EXT	Less developed countries (other than EU, EFTA and Candidate countries)
+EXT_EU	Extra-EU
+EXT_EU27_2020	Extra-EU27 (from 2020)
+EXT_EU28	Extra-EU28 (2013-2020)
+EXT_EU27_2007	Extra-EU27 (2007-2013)
+EXT_EU25	Extra-EU25 (2004-2006)
+EXT_EU15	Extra-EU15 (1995-2004)
+EXT_EU12	Extra-EU12 (1986-1994)
+EXT_EA	Extra-euro area
+EXT_EA21	Extra-euro area - 21 countries (from 2026)
+EXT_EA20	Extra-euro area - 20 countries (2023-2025)
+EXT_EA19	Extra-euro area - 19 countries (2015-2022)
+EXT_EA18	Extra-euro area - 18 countries (2014)
+EXT_EA17	Extra-euro area - 17 countries (2011-2013)
+EXT_EA16	Extra-euro area - 16 countries (2009-2010)
+EXT_EA15	Extra-euro area - 15 countries (2008))
+EXT_EA13	Extra-euro area - 13 countries (2007)
+EXT_EA12	Extra-euro area - 12 countries (2001-2006)
+EXT_EA11	Extra-euro area - 11 countries (1999-2000)
+EXT_EU_NAL	Extra-EU, not allocated
+EXT_EA_NAL	Extra-euro area, not allocated
+EXT_FOR_HDI	Countries other than EU, EFTA and Candidate countries with Human Development Index (HDI) ranking
+EXT_FOR_HDI_VH	Countries other than EU, EFTA and Candidate countries with very high Human Development Index (HDI)
+EXT_FOR_HDI_H	Countries other than EU, EFTA and Candidate countries with high Human Development Index (HDI)
+EXT_FOR_HDI_M	Countries other than EU, EFTA and Candidate countries with medium Human Development Index (HDI)
+EXT_FOR_HDI_L	Countries other than EU, EFTA and Candidate countries with low Human Development Index (HDI)
+NEU27_2020_NEFTA	Non-EU27 countries (from 2020) nor EFTA countries
+NEU27_2020	Non-EU27 countries (from 2020)
+NEU27_2020_FOR	Non-EU27 countries (from 2020) nor reporting country
+NEU28_FOR	Non-EU28 countries (2013-2020) nor reporting country
+NEU27_2007_FOR	Non-EU27 countries (2007-2013) nor reporting country
+EUR_NEU	European non-EU countries (aggregate changing according to the context)
+EUR_NEU27_2020_NEFTA	European non-EU27 countries (from 2020) and European non-EFTA countries
+EUR_NEU27_2020	European non-EU27 countries (from 2020)
+EUROTH	European countries not EU nor EFTA (aggregate changing according to the context)
+EUR_OTH	Other European countries (aggregate changing according to the context)
+EUR_NSP	European countries, not specified
+AFR	Africa
+AFR_C_S	Central and South Africa
+AFR_C	Central Africa
+AO	Angola
+CM	Cameroon
+CF	Central African Republic
+TD	Chad
+CG	Congo
+CD	Democratic Republic of the Congo
+GQ	Equatorial Guinea
+GA	Gabon
+ST	São Tomé and Príncipe
+AFR_E	Eastern Africa
+BI	Burundi
+KM	Comoros
+DJ	Djibouti
+ER	Eritrea
+ET	Ethiopia
+KE	Kenya
+MG	Madagascar
+MW	Malawi
+MU	Mauritius
+MZ	Mozambique
+RW	Rwanda
+SC	Seychelles
+SO	Somalia
+UG	Uganda
+TZ	Tanzania
+ZM	Zambia
+ZW	Zimbabwe
+AFR_N	Northern Africa
+DZ	Algeria
+EG	Egypt
+LY	Libya
+MA	Morocco
+SS	South Sudan
+SD	Sudan
+TN	Tunisia
+EH	Western Sahara
+AFR_S	Southern Africa
+BW	Botswana
+LS	Lesotho
+NA	Namibia
+ZA	South Africa
+SZ	Eswatini
+AFR_W	Western Africa
+BJ	Benin
+BF	Burkina Faso
+CV	Cabo Verde
+CI	Côte d’Ivoire
+GM	Gambia, The
+GH	Ghana
+GN	Guinea
+GW	Guinea-Bissau
+LR	Liberia
+ML	Mali
+MR	Mauritania
+NE	Niger
+NG	Nigeria
+SH	Saint Helena, Ascension and Tristan da Cunha
+SN	Senegal
+SL	Sierra Leone
+TG	Togo
+AFR_OTH	Other African countries (aggregate changing according to the context)
+AFR_NSP	African countries, not specified
+AME	America
+AME_N	Northern America
+BM	Bermuda
+CA_US	Canada and United States
+CA	Canada
+GL	Greenland
+PM	Saint Pierre and Miquelon
+US	United States
+AME_N_OTH	Other Northern American countries
+AME_N_NSP	Northern American countries, not specified
+AME_X_N	Latin America and the Caribbean
+AME_C_CRB	Central America and Caribbean
+CRB	Caribbean
+AI	Anguilla
+AG	Antigua and Barbuda
+AW	Aruba
+BS	Bahamas
+BB	Barbados
+BQ	Bonaire, Saint Eustatius and Saba
+VG	British Virgin Islands
+KY	Cayman Islands
+CU	Cuba
+CW	Curaçao
+DM	Dominica
+DO	Dominican Republic
+GD	Grenada
+HT	Haiti
+JM	Jamaica
+MS	Montserrat
+AN	Netherlands Antilles
+PR	Puerto Rico
+BL	Saint Barthélemy
+KN	Saint Kitts and Nevis
+LC	Saint Lucia
+MF	Saint Martin
+VC	Saint Vincent and the Grenadines
+SX	Sint Maarten
+TT	Trinidad and Tobago
+TC	Turks and Caicos Islands
+VI	US Virgin Islands
+AME_C_S	Central and South America
+AME_LAT	Latin American countries
+AME_C	Central America
+BZ	Belize
+CR	Costa Rica
+SV	El Salvador
+GT	Guatemala
+HN	Honduras
+MX	Mexico
+NI	Nicaragua
+PA	Panama
+AME_S	South America
+AR	Argentina
+BO	Bolivia
+BR	Brazil
+CL	Chile
+CO	Colombia
+EC	Ecuador
+FK	Falkland Islands
+GY	Guyana
+PY	Paraguay
+PE	Peru
+SR	Suriname
+UY	Uruguay
+VE	Venezuela
+AME_C_S_OTH	Other Central or South American countries
+AME_X_N_NSP	Latin America and the Caribbean countries, not specified
+AME_OTH	Other American countries (aggregate changing according to the context)
+ASI	Asia
+ASI_C	Central Asia
+KZ	Kazakhstan
+KG	Kyrgyzstan
+TJ	Tajikistan
+TM	Turkmenistan
+UZ	Uzbekistan
+ASI_E	Eastern Asia
+CN	China
+CN_X_HK	China except Hong Kong
+HK	Hong Kong
+MO	Macao
+JP	Japan
+MN	Mongolia
+KP	North Korea
+KR	Republic of Korea
+TW	Taiwan
+TW_CAP	Taipei
+ASI_S	Southern Asia
+AF	Afghanistan
+BD	Bangladesh
+BT	Bhutan
+IO	British Indian Ocean Territory
+IN	India
+IR	Iran
+MV	Maldives
+NP	Nepal
+PK	Pakistan
+LK	Sri Lanka
+ASI_S_E	South-Eastern Asia
+BN	Brunei Darussalam
+KH	Cambodia
+ID	Indonesia
+LA	Laos
+MY	Malaysia
+MM	Myanmar/Burma
+PH	Philippines
+SG	Singapore
+TH	Thailand
+TL	Timor-Leste
+VN	Viet Nam
+ASI_W_IR	Western Asia including Iran
+ASI_W	Western Asia
+AM	Armenia
+AZ	Azerbaijan
+BH	Bahrain
+IQ	Iraq
+IL	Israel
+JO	Jordan
+KW	Kuwait
+LB	Lebanon
+PS	Palestine*
+OM	Oman
+QA	Qatar
+SA	Saudi Arabia
+SY	Syria
+AE	United Arab Emirates
+YE	Yemen
+ASI_NME	Near and Middle East Asia (aggregate changing according to the context)
+ASI_NME_OTH	Other Near and Middle East Asian countries
+ASI_G	Gulf Arabian Countries
+ASI_W_OTH	Other Western Asian countries
+ASI_OTH	Other Asian countries (aggregate changing according to the context)
+ASI_NSP	Asian countries, not specified
+ASI_OCE_OTH	Other Asian and Oceanian countries (aggregate changing according to the context)
+OCE_PLR	Oceania and southern polar regions
+OCE	Oceania
+AU_NZ	Australia and New Zealand
+AU	Australia
+AU_ISL	Australian Oceania
+CX	Christmas Island
+CC	Cocos (Keeling) Islands
+HM	Heard Island and McDonald Islands
+NF	Norfolk Island
+NZ	New Zealand
+NZ_ISL	New Zealand Oceania
+MEL	Melanesia
+FJ	Fiji
+NC	New Caledonia
+PG	Papua New Guinea
+SB	Solomon Islands
+VU	Vanuatu
+MIC	Micronesia
+GU	Guam
+KI	Kiribati
+MH	Marshall Islands
+FM	Federated States of Micronesia
+NR	Naoero
+MP	Northern Mariana Islands
+PW	Palau
+POL	Polynesia
+AS	American Samoa
+CK	Cook Islands
+PF	French Polynesia
+NU	Niue
+PN	Pitcairn Islands
+WS	Samoa
+TK	Tokelau
+TO	Tonga
+TV	Tuvalu
+WF	Wallis and Futuna
+US_ISL	American Oceania (US)
+UM	United States Minor Outlying Islands
+OCE_OTH	Other Oceanian countries (aggregate changing according to the context)
+OCE_NSP	Oceanian countries, not specified
+PLR	Southern polar regions
+AQ	Antarctica
+BV	Bouvet Island
+GS	South Georgia and the South Sandwich Islands
+TF	French Southern and Antarctic Lands
+EUI	Institutions and bodies of the European Union
+EUI_X_EAI	EU institutions except the institutions of the euro area (aggregate changing according to the context)
+PARL	European Parliament
+COMM	European Commission
+ECB	European Central Bank (ECB)
+EIB	European Investment Bank (EIB)
+ESM	European Stability Mechanism
+EFSF	European Financial Stability Facility
+IMF	International Monetary Fund
+ACP	African, Caribbean and Pacific Group of States, signatories of the Partnership Agreement
+ACP_AFR	African ACP states
+ACP_CRB	Caribbean ACP states
+ACP_PAC	Pacific ACP states
+ASEAN	Association of Southeast Asian Nations
+DAC	Development assistance committee (DAC)
+EHEA	European Higher Education Area (Bologna Process)
+EURMED	Mediterranean countries in the Euro-Mediterranean Partnership
+FZ	Franc Zone
+G20_X_EU27_2020	Group of Twenty except the EU27 countries (from 2020)
+MACR	Mashrek
+MAGR	Maghreb
+MED	Mediterranean Basin Countries
+MED_X_HR	Mediterranean Basin Countries except Croatia
+MERCOSUR	Southern Common Market Southern Common Market (MERCOSUR5_1991, MERCOSUR4_2016)
+MERCOSUR5_1991	Southern Common Market – 5 countries (1991-2016)
+MERCOSUR4_2016	Southern Common Market – 4 countries (from 2016)
+NAFTA	North American Free Trade Agreement
+ODA	Official Development Assistance (ODA) recipients from Development Assistance Committee (DAC)
+OECD	Organisation for Economic Co-operation and Development (OECD)
+OECD34	Organisation for Economic Co-operation and Development (OECD - 34 countries)
+OECD_NEU	OECD non-EU countries
+OPEC	Organization of Petroleum Exporting Countries (OPEC)
+OPEC12	Organization of Petroleum Exporting Countries (OPEC - 12 countries)
+USMCA	United States-Mexico-Canada Agreement (USMCA)
+ORG_NEUR	Non European International Organizations
+DAE	Dynamic Asian economies (DAEs)
+FOR	Foreign country
+LDC	Least developed countries
+LMIC	Lower middle income countries
+MSHO	Member State of head office
+NAT	Reporting country
+NIC_S1	Core Newly Industrializing Countries
+NIC_S2A	Asian NICs of the second wave of industrialization
+NIC_S2LA	Latin American NICs of the second wave of industrialization
+OFFSHO	Offshore financial centers
+OLIC	Other low income countries
+RNC	Recognised non-citizens
+STLS	Stateless
+THRD	Third country
+TOTAL	Total
+UMIC_X_CN	Upper middle income countries except China
+WORLD	All countries of the world
+WRL_NAL	World - not allocated
+WRL_REST	Rest of the world
+WRL_X_REP	World total except for the reporting country
+WRL_X_EUR	World except Europe
+OTH	Others
+NAL	Not allocated
+NAP	Not applicable
+NRP	No response
+NSP	Not specified
+UNK	Unknown
