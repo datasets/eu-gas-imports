@@ -7,7 +7,7 @@ Updated annually from Eurostat (see Upkeep).
 - **Russia's share fell by two-thirds.** Russia's gas peaked at 160 billion cubic metres in 2019, 43% of extra-EU imports. After the invasion of Ukraine it fell to 84 billion in 2022 and 33 billion in 2023, then rose slightly to 38 billion in 2024.
 - **Norway and the US moved to the top.** Norway's gas rose from 59 to 85 billion cubic metres between 2021 and 2024, a record, and US gas went from nothing in 2015 to 20 billion in 2021 and 57 billion in 2023. Together they made up about half of the fall in Russian gas; the rest came from importing less.
 - **The EU imports less.** Imports from outside the EU fell from 375 billion cubic metres in 2019 to 278 billion in 2024, as demand dropped.
-- **Russian gas still arrives.** In 2024, France (7.4 billion), Spain (6.4 billion) and Italy (5.7 billion) imported the most gas reported as Russian, followed by Hungary, Belgium, Greece and Slovakia.
+- **Russian gas was still arriving in 2024, but the EU is ending it.** [A full ban](https://www.eeas.europa.eu/delegations/ukraine/russian-gas-imports-council-gives-final-greenlight-stepwise-ban_en) covers liquefied gas from the start of 2027 and pipeline gas from autumn 2027. In 2024, France (7.4 billion), Spain (6.4 billion) and Italy (5.7 billion) imported the most gas reported as Russian, followed by Hungary, Belgium, Greece and Slovakia.
 
 ## Data
 
